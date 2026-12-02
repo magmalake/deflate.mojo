@@ -162,7 +162,7 @@ boundary.
 ## Develop
 
 ```sh
-pixi run test    # Mojo 1.3.0.dev2026112605
+pixi run test    # Mojo 1.3.0.dev2026120205
 pixi run lint
 ```
 
