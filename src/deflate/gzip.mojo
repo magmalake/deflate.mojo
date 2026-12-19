@@ -282,7 +282,7 @@ struct GzipReader(Movable, Sized):
     # ── window and input, as for `Inflater` ──
 
     @always_inline
-    def output(self) -> Span[UInt8, origin_of(self.inflater.out.buf)]:
+    def output(self) -> Span[UInt8, origin_of(self.inflater.out.buf[0])]:
         """Everything decoded and not yet compacted away."""
         return Span(self.inflater.out.buf)[: self.inflater.out.n]
 

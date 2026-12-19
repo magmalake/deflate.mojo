@@ -590,7 +590,7 @@ struct Inflater(Movable, Sized):
     # ── window ──
 
     @always_inline
-    def output(self) -> Span[UInt8, origin_of(self.out.buf)]:
+    def output(self) -> Span[UInt8, origin_of(self.out.buf[0])]:
         """The window: everything decoded and not yet compacted away."""
         return Span(self.out.buf)[: self.out.n]
 
