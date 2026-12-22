@@ -659,7 +659,7 @@ struct Inflater(Movable, Sized):
         mut self,
         data: Span[UInt8, _],
         complete: Bool,
-        want: Int = Int.MAX,
+        want: Int = Int.max,
     ) raises -> InflateStatus:
         """Decode from `data` (the input so far, from where the last call
         left off unless `discard_input` said otherwise; all of it if
