@@ -340,7 +340,7 @@ struct GzipReader(Movable, Sized):
         mut self,
         data: Span[UInt8, _],
         complete: Bool,
-        want: Int = Int.MAX,
+        want: Int = Int.max,
     ) raises -> InflateStatus:
         """Decode from `data` until the window holds `want` bytes: `OUTPUT`,
         `NEED_INPUT` or `FINISHED`, as `Inflater.run`. Raises what `gunzip`
