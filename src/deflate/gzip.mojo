@@ -1,4 +1,4 @@
-"""gzip (RFC 1952) framing over the raw DEFLATE in `raw.mojo`.
+"""Gzip (RFC 1952) framing over the raw DEFLATE in `raw.mojo`.
 
 `gunzip` decodes a whole `.gz` file: every member of a concatenated stream,
 each one's header (all five flags: FTEXT, FHCRC, FEXTRA, FNAME, FCOMMENT)
