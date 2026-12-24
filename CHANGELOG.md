@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Builds without compiler warnings: one doc string reworded.
+
 ## [0.3.5] - 2026-12-21
 
 ### Changed
