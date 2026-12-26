@@ -20,6 +20,11 @@ lint = { cmd = "mojolint --lsp -I src src tests" }
 [package]
 name = "deflate-mojo"
 version = "0.3.6"
+description = "DEFLATE (RFC 1951) and gzip (RFC 1952) in pure Mojo — inflate, deflate, gunzip and gzip, no FFI."
+homepage = "https://magmalake.dev"
+repository = "https://github.com/magmalake/deflate.mojo"
+license = "Apache-2.0"
+license-file = "LICENSE"
 
 [package.build]
 backend = { name = "pixi-build-mojo", version = "0.3.*" }
