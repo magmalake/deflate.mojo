@@ -29,7 +29,7 @@ From 0.3.6 it is also a prebuilt conda package on [Mojo Forge](https://forge.moj
 
 ```sh
 pixi workspace channel add https://conda.modular.com/max https://forge.mojolang.org
-pixi add deflate
+pixi add "https://forge.mojolang.org::deflate"
 ```
 
 ## Use
