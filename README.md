@@ -24,10 +24,6 @@ pixi init app -c conda-forge -c https://conda.modular.com/max -c https://forge.m
 pixi add "mojo-compiler==1.3.0" "https://forge.mojolang.org::deflate"
 ```
 
-[mojoshelf](https://mojoshelf.org) has `deflate-mojo` 0.3.6, which `pixi shelf add deflate-mojo`
-builds from source. Use one or the other in a project: they install
-the same files.
-
 ## Use
 
 ```mojo
